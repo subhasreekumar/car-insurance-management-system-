@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Car Insurance Management System</title>
+</head>
+<body>
+    <h1>Add New Policy</h1>
+    <form id="policyForm">
+        <input type="text" id="customerName" placeholder="Customer Name" required>
+        <input type="text" id="policyType" placeholder="Policy Type" required>
+        <input type="number" id="coverageAmount" placeholder="Coverage Amount" required>
+        <input type="number" id="deductible" placeholder="Deductible" required>
+        <input type="date" id="startDate" required>
+        <input type="date" id="endDate" required>
+        <input type="number" id="premiumAmount" placeholder="Premium Amount" required>
+        <button type="submit">Add Policy</button>
+    </form>
+
+    <h2>Policies</h2>
+    <ul id="policyList"></ul>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
